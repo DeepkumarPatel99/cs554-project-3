@@ -1,0 +1,11 @@
+[
+    {
+        "CreatedAt": "2026-11-23T19:55:40Z",
+        "Driver": "local",
+        "Labels": null,
+        "Mountpoint": "/var/lib/docker/volumes/project3-dev-redis-data/_data",
+        "Name": "project3-dev-redis-data",
+        "Options": null,
+        "Scope": "local"
+    }
+]

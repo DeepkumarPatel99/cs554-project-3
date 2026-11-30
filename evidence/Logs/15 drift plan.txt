@@ -1,0 +1,29 @@
+module.app_stack.docker_volume.redis_data: Refreshing state... [id=project3-dev-redis-data]
+module.app_stack.docker_image.redis: Refreshing state... [id=sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fberedis:7-alpine]
+module.app_stack.docker_image.api: Refreshing state... [id=sha256:0c918c9db4e66d062cac73563fc5666e0b7ac22cbb34d4b8dfec35bd1cc3c06dcs454-project3-api:1.0]
+module.app_stack.docker_network.private: Refreshing state... [id=6e737760da82b3772be3f3f9c9c68805e29733f7a92985ad7066a07abbb25622]
+module.app_stack.docker_container.redis: Refreshing state... [id=5886053969ad11751ab9f22c1232d563d1d38468c64cb9c375dfe5909295f863]
+module.app_stack.docker_container.api: Refreshing state... [id=3ffd65b2764a7e2dcea29063bf7de772e1b736a4f6ee3a80e2f254d385fafba8]
+
+Terraform used the selected providers to generate the following execution
+plan. Resource actions are indicated with the following symbols:
+  ~ update in-place
+
+Terraform will perform the following actions:
+
+  # module.app_stack.docker_container.api will be updated in-place
+  ~ resource "docker_container" "api" {
+        id                                          = "3ffd65b2764a7e2dcea29063bf7de772e1b736a4f6ee3a80e2f254d385fafba8"
+        name                                        = "project3-dev-api"
+      ~ restart                                     = "always" -> "no"
+        # (50 unchanged attributes hidden)
+
+        # (2 unchanged blocks hidden)
+    }
+
+Plan: 0 to add, 1 to change, 0 to destroy.
+
+─────────────────────────────────────────────────────────────────────────────
+
+Note: You didn't use the -out option to save this plan, so Terraform can't
+guarantee to take exactly these actions if you run "terraform apply" now.

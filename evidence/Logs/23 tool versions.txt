@@ -1,0 +1,4 @@
+Terraform v1.17.2
+on windows_amd64
++ provider registry.terraform.io/kreuzwerker/docker v4.6.0
+

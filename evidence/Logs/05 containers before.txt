@@ -1,0 +1,3 @@
+CONTAINER ID   IMAGE          COMMAND                  CREATED         STATUS         PORTS                      NAMES
+930229d5b030   0c918c9db4e6   "docker-entrypoint.s…"   3 minutes ago   Up 3 minutes   127.0.0.1:8080->3000/tcp   project3-dev-api
+5886053969ad   7f7d30b7fdd0   "docker-entrypoint.s…"   3 minutes ago   Up 3 minutes   6379/tcp                   project3-dev-redis

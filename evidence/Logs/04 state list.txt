@@ -1,0 +1,6 @@
+module.app_stack.docker_container.api
+module.app_stack.docker_container.redis
+module.app_stack.docker_image.api
+module.app_stack.docker_image.redis
+module.app_stack.docker_network.private
+module.app_stack.docker_volume.redis_data
