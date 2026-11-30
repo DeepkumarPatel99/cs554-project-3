@@ -1,7 +1,7 @@
 # Project 3: Reproducible Infrastructure with Terraform
 
 Name: Deepkumar Patel
-Course: CS 554 — Introduction to Cloud Computing
+ (CS 554 — Introduction to Cloud Computing)
 
 ## Overview
 
